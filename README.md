@@ -190,16 +190,6 @@ theme: {
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 📞 Support
-
-For questions or support, please contact:
-- Email: info@hopeforward.org
-- Phone: +1 (555) 123-4567
-- Address: 123 Hope Street, Community City
 
 ---
 
